@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <title>Contact Page | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 100%;
+        min-height: 100vh;
+        background: url(resources/background.svg) no-repeat center / cover;
+        font-family: "Be Vietnam Pro", sans-serif;
+      }
+
+      .header {
+        position: relative;
+        padding: 2.8rem;
+      }
+
+      .logo {
+        position: absolute;
+        left: 72px;
+        top: 20px;
+      }
+
+      main {
+        width: 810px;
+        display: flex;
+        flex-direction: column;
+        color: #fff;
+        align-items: center;
+        margin: 0 auto;
+      }
+
+      .text {
+        text-align: center;
+        margin-bottom: 4.5rem;
+      }
+
+      .title {
+        font-size: 4rem;
+        font-weight: 700;
+      }
+
+      .desc {
+        font-size: 2rem;
+        font-weight: 500;
+      }
+
+      .contact-form {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        font-size: 0.875rem;
+        gap: 1.5rem;
+        margin-bottom: 50px;
+      }
+
+      .form-group {
+        height: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem 1.125rem;
+      }
+
+      label {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      input::placeholder {
+        color: #111729;
+      }
+
+      .form-item input,
+      .form-item select,
+      .form-item textarea {
+        padding: 24px 22px;
+        border-radius: 16px;
+        border: none;
+        font-size: 1rem;
+        font-weight: 500;
+        color: #111729;
+        font-family: "Be Vietnam Pro", sans-serif;
+      }
+
+      .select {
+        position: relative;
+      }
+
+      .select::after {
+        content: "";
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        width: 24px;
+        height: 24px;
+        background: url(resources/Expand_down.svg) no-repeat center / contain;
+        pointer-events: none;
+      }
+
+      select {
+        width: 100%;
+        appearance: none;
+        padding-right: 22px;
+        cursor: pointer;
+      }
+
+      .form-item textarea {
+        min-height: 228px;
+        resize: none;
+      }
+
+      .form-item.textarea {
+        grid-column: 1 / -1;
+      }
+      
+      button {
+        width: 100%;
+        padding: 1.5rem 1.375rem;
+        font-size: 1.25rem;
+        font-weight: 700;
+        border: none;
+        border-radius: 16px;
+        color: #4036A9;
+        cursor: pointer;
+      }
+
+      @media (max-width:640px) {
+
+        .logo {
+          top: 20px;
+          left: 12px;
+        }
+
+        .title {
+          font-size: 2.5rem;
+        }
+
+        .desc {
+          font-size: 1rem;
+        }
+        
+        main {
+          width: 100%;
+          padding: 0 0.75rem;
+        }
+
+        .form-group {
+          grid-template-columns: 1fr;
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="resources/Logo.svg" alt="logo">
+    </header>
+
+    <main>
+      <div class="text">
+        <h1 class="title">Interested in our business pricing?</h1>
+        <p class="desc">Fill out the form to view details and we’ll contact you as soon as possible.</p>
+      </div>
+
+      <form action="#" method="post" class="contact-form">
+        <div class="form-group">
+          <label class="form-item" for="name">
+            Name
+            <input type="text" id="name" placeholder="Ethan Johnson">
+          </label>
+
+          <label class="form-item" for="email">
+            Company Email
+            <input type="text" id="email" placeholder="ethan@johnson.com">
+          </label>
+
+          <label class="form-item select" for="size">
+            Company Size
+            <select id="size">
+              <option value="50-100">50-100 employees</option>
+              <option value="100-500">100-500 employees</option>
+              <option value="500-1000">500-1000 employees</option>
+            </select>
+          </label>
+
+          <label class="form-item select" for="subject">
+            Subject
+            <select>
+              <option value="Building Landing pages" id="subject">Building Landing pages</option>
+            </select>
+          </label>
+
+          <label class="form-item textarea" for="message">
+            Message
+            <textarea id="message">50-100 employees</textarea>
+          </label>
+        </div>
+        
+        <div class="form-action">
+          <button type="submit">Contact Sales</button>
+        </div>
+        
+      </form>
+    </main>
+  </body>
+</html>
