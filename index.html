@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact us to learn more about our business pricing and services. Fill out the form and our team will get back to you as soon as possible.">
+
 
     <link
       rel="icon"
@@ -44,11 +46,12 @@
       }
 
       main {
-        width: 810px;
+        max-width: 842px;
         display: flex;
         flex-direction: column;
         color: #fff;
         align-items: center;
+        padding: 0 1rem;
         margin: 0 auto;
       }
 
@@ -60,6 +63,7 @@
       .title {
         font-size: 4rem;
         font-weight: 700;
+        margin-bottom: 1rem;
       }
 
       .desc {
@@ -93,9 +97,6 @@
         gap: 4px;
       }
 
-      input::placeholder {
-        color: #111729;
-      }
 
       .form-item input,
       .form-item select,
@@ -107,6 +108,14 @@
         font-weight: 500;
         color: #111729;
         font-family: "Be Vietnam Pro", sans-serif;
+      }
+
+      .form-item select {
+        color: #999;
+      }
+
+      .form-item select:valid {
+        color: #111729;
       }
 
       .select {
@@ -129,6 +138,7 @@
         appearance: none;
         padding-right: 22px;
         cursor: pointer;
+        color: #999;
       }
 
       .form-item textarea {
@@ -193,18 +203,21 @@
         <div class="form-group">
           <label class="form-item" for="name">
             Name
-            <input type="text" id="name" placeholder="Ethan Johnson">
+            <input type="text" id="name" placeholder="Name">
           </label>
 
           <label class="form-item" for="email">
             Company Email
-            <input type="text" id="email" placeholder="ethan@johnson.com">
+            <input type="text" id="email" placeholder="Email">
           </label>
 
           <label class="form-item select" for="size">
             Company Size
-            <select id="size">
-              <option value="50-100">50-100 employees</option>
+            <select id="size" required>
+              <option value="">
+                Project size
+              </option>
+              <option value="50-100" selected>50-100 employees</option>
               <option value="100-500">100-500 employees</option>
               <option value="500-1000">500-1000 employees</option>
             </select>
@@ -212,14 +225,19 @@
 
           <label class="form-item select" for="subject">
             Subject
-            <select>
-              <option value="Building Landing pages" id="subject">Building Landing pages</option>
+            <select id="subject" required>
+              <option value="" selected>
+                Project type
+              </option>
+              <option value="Building Landing pages" selected>Building Landing pages</option>
+              <option value="Webflow Development">Webflow Development</option>
+              <option value="Design">Design</option>
             </select>
           </label>
 
           <label class="form-item textarea" for="message">
             Message
-            <textarea id="message">50-100 employees</textarea>
+            <textarea id="message" placeholder="Message"></textarea>
           </label>
         </div>
         
